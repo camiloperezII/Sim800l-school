@@ -11,7 +11,7 @@ SoftwareSerial sim800(SIM800_TX, SIM800_RX);
 #define ORANGE_LED  D7   
 #define BUZZER      D0   
 
-String phoneNumber = "09691777620";
+String phoneNumber = "enterphoneno.";
 
 // ---- SETUP ----
 void setup() {
